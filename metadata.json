@@ -1,0 +1,10 @@
+
+{
+  "name": "Controle Individual de Sócios",
+  "version": "4.0.0",
+  "description": "Sistema profissional de gestão individual para sócios e participantes - V4 By Campos",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
